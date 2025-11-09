@@ -152,16 +152,5 @@ Python
 - One row per PDF with all metadata fields as columns
 - Include summary row or separate summary section
 
----
 
-## Clarifying Questions (Yes/No)
-
-1. **Recursive traversal**: Should the tool follow symbolic links when traversing directories recursively? Skipping recrusive for now
-2. **Console output detail**: Should the default console output show individual PDF details in a table, or only the summary statistics? --> Both
-3. **CSV summary**: Should CSV output include summary statistics as a separate section/rows, or only individual PDF data? --> Both
-4. **Progress bar**: Should the progress bar (tqdm) always be shown, or only when processing more than N files (e.g., >10)? --> Always
-5. **Output directory**: Should the tool create parent directories if they don't exist when using `--save`? --> No
-6. **File validation**: Should the tool validate that files with .pdf extension are actually valid PDFs before attempting to extract metadata? --> Yes
-7. **Password-protected PDFs**: Should password-protected PDFs be skipped silently, or logged with a warning message? --> Skip with log warning
-8. **Path format**: Should file paths in output always be absolute, or preserve relative paths when possible? --> Absolute
 
